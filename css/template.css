@@ -1,0 +1,135 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  overflow-x: hidden;
+}
+#button{
+    margin-left:auto;
+   }
+   .slider1{
+    height: 500px;
+   }
+   #btn1{
+    height: 10px;
+    width: 10px;
+    background-color: red;
+   }
+   .carousel-indicators{
+    position: absolute;
+    transform: translateX(-500px);
+    top: 350px;
+    gap: 20px;
+   }
+   .carousel-caption{
+    position : fixed;
+    top: 20%;
+    font-size: 30px;
+    font-weight: 800;
+   
+   }
+   .para{
+    text-transform: capitalize;
+    width: 0;
+    overflow: hidden;
+    border-right: 1px solid black;
+    white-space: nowrap;
+     animation: typing steps(15,end) alternate infinite 8s;
+   }
+   @keyframes typing{
+    0%{
+        width: 0%;
+    }
+    50%{
+        width: 100%;
+    }
+   }
+   #previcon{
+   position: absolute;
+    top: 50%;
+    left: 78%;
+   }
+   #nexticon{
+    position: absolute;
+    top: 50%;  
+   }
+   .carousel{
+    filter: opacity(0.9);
+   }
+  .emptydiv{
+    height: 100px;
+    width: 65%;
+    background-color: white;
+    position: absolute;
+    right:10px;
+    transform: translateY(430px);
+  }
+  .btn-outline-info{
+    margin-left: 30px;
+  }
+
+  
+#sdiv{
+height: 280px;
+}
+
+  #modalbtn{
+    position: relative;
+    bottom: 108%;
+    left: 95px;
+    height: 60px;
+    width: 60px;
+  }
+  #modaldiv{
+    height: 650px;
+  }
+  #contentdiv{
+    height: 360px;
+    width: 300px;
+    background-color: white;
+    position: relative;
+    bottom: 80%;
+    left: 35%;
+    display: grid;
+  }
+  .eventdiv{
+    height: 50px;
+    width: 70px;
+    position: relative;
+    top:50px;
+  }
+  .image-div {
+    height: 275px;
+    position: relative; 
+  }
+.btn-1{
+  transform: translateY(80px);
+  font-weight: bolder;
+  height: 40px;
+  width: 120px;
+}
+#join-btn
+{
+  position: relative;
+  right: 130px;
+  width: 100px;
+}
+#inputtag{
+  outline: none;
+  outline-color: yellow;
+  border: none;
+}
+#emaildiv{
+  transform: translateY(-30px);
+  
+}
+.fa-trophy{
+  font-size: 50px;
+  height: 40px;
+  margin-top: 80px;
+  margin-left: 40%;
+}
+
+
+  
